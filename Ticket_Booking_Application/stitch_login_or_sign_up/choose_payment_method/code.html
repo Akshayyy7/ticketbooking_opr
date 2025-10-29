@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Payment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9f506",
+              "background-light": "#f8f8f5",
+              "background-dark": "#121212",
+              "surface-dark": "#1E1E1E",
+              "on-surface-dark": "#E0E0E0",
+              "on-surface-dark-secondary": "#A8A8A8",
+              "mango-orange": "#FF9F43",
+              "mango-dark-blue": "#2C3A47",
+              "mango-light-gray": "#F7F8FA",
+              "mango-green": "#2ecc71",
+              "mango-red": "#e74c3c"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-mango-light-gray dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-mango-light-gray dark:bg-background-dark group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-mango-light-gray dark:bg-surface-dark p-4 shadow-sm dark:border-b dark:border-gray-800">
+<button class="text-mango-dark-blue dark:text-on-surface-dark flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-mango-dark-blue dark:text-on-surface-dark">Secure Payment</h2>
+<div class="size-10 shrink-0"></div> 
+</header>
+<main class="flex-grow pb-28">
+<div class="px-4 text-center pt-6 pb-2">
+<h1 class="text-mango-dark-blue dark:text-on-surface-dark tracking-tight text-[32px] font-bold leading-tight">Amount Payable: ₹125.00</h1>
+<p class="text-gray-500 dark:text-on-surface-dark-secondary text-sm font-normal leading-normal pt-1">1 Adult, Mango Stand to City Center</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-4 mx-4 my-4 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700">
+<p class="text-mango-dark-blue dark:text-on-surface-dark text-base font-medium leading-normal pb-3 text-center">Scan &amp; Pay using any UPI App</p>
+<div class="flex justify-center">
+<div class="w-full max-w-[200px] overflow-hidden bg-center bg-no-repeat bg-cover aspect-square rounded-lg bg-white p-2" data-alt="UPI QR code for payment"><div class="w-full h-full bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVKkPuOw4kmdhzzPmWZSyBekEoOvPadL330xfsB3x_hmSmfuX1D7IDEnuBRJokTLTrXuSmGtzVTAPuXaXW4vRr0I38fEUJ_fKveNUTRi968TLYKwA05D9WJA4V4GOvhg2RXiojZnDbuRe554BjtuqKPX_aGl4A6S4alpxJnn3pZt12rzqv16xu7nkA6SSgMcA-eC7hTaOhf4OlCgR7iFWurNIbypwLrXkOhmAoOV6v61i24GntUw4pdsNGTzx562Q7TGziOxerdKM");'></div></div>
+</div>
+<div class="text-center pt-4">
+<p class="text-gray-600 dark:text-on-surface-dark-secondary text-sm">UPI ID: bus-ticket@mango</p>
+<button class="text-mango-orange font-semibold text-sm mt-1 inline-flex items-center gap-1">
+                        Tap to copy UPI ID
+                        <span class="material-symbols-outlined !text-base">content_copy</span>
+</button>
+</div>
+</div>
+<div class="px-4 text-center my-4">
+<span class="text-gray-500 dark:text-on-surface-dark-secondary text-sm">OR PAY USING</span>
+</div>
+<div class="space-y-3 px-4">
+<div class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-surface-dark overflow-hidden shadow-sm">
+<div class="p-4 border-b border-gray-200 dark:border-gray-700">
+<h3 class="font-bold text-mango-dark-blue dark:text-on-surface-dark">Pay using UPI Apps</h3>
+</div>
+<div class="p-4 space-y-4">
+<div class="flex justify-around items-center">
+<button class="flex flex-col items-center gap-2">
+<img alt="GPay logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA0CbeNCkIoB0-6QJjO9u5NGceia5PHMVzDhcuVtuAyxKUZ1T7UDx-AUD-7r32iRj4XB7Rcr7mHuHvPo_1Ml5yFvCiyWtWyd57RVOEieljAN6YnbUrBUyUu--D9sMco0d_7lWw4Nfap1V1i-gGNd3nfZzsgFgAUP9Y4l0tXgZMrZiydFawzvHhAKl0ll_H03ZmnnyAuaz3_WuSUrQhP0XxTAT0ivQwsAMAMX377Yc74YsD7rXD6-vQUeAH_wYgPHbWK_yqYLZepE0"/>
+<span class="text-xs text-gray-600 dark:text-on-surface-dark-secondary">GPay</span>
+</button>
+<button class="flex flex-col items-center gap-2">
+<img alt="PhonePe logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRtGUxPsKQw41FKme_PFU3lrzgc-UycPoRyEul51aMQowMO-1yCu4FjBDqDywYADhAJ_WsmXYHYGBHZ_CisMUuwpwFN_PjGEN2mSOg0JxiJkUCAHnWj144lvWmIntVfEx8b0wv25B-hGtIDGFOaXHc3yYzoTY_WUhuWd-sxpFZ_o754t6sFXAxsdyTqHJY7Gne8d7n7ni-CZSMFHVxInqmXt-RbYqqLAOSslVFZ4q9QTbD3FBpVy3QAum9fN3Lzu0jRK-ZZzdAsPc"/>
+<span class="text-xs text-gray-600 dark:text-on-surface-dark-secondary">PhonePe</span>
+</button>
+<button class="flex flex-col items-center gap-2">
+<img alt="Paytm logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6R-t8QN_cmqXnz3_W8lkEwj56KRL7rPcwmTjZeQobXmCPu_VhPRsDCLz-RMw7kQRFfbKWAIPZCpI9fl3JDkjiyjcYAPkC9Qc-6AhZB8UcSPjh1ZGxLYGlEsyFZY7OpUkaYd7LmSIyBWB5ZPB43xT_4q2KPCP6RoVCx_aeSu47FaTwJpOX9FHSpHEIljRBjtQVcjXqVVsXnJn4aR9b1bHYv7M6y1UuIeyuerWpOCIL46isLeB8_UrZbd5LK99wKqn9fpX6_xfglKI"/>
+<span class="text-xs text-gray-600 dark:text-on-surface-dark-secondary">Paytm</span>
+</button>
+</div>
+<div class="relative">
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark dark:placeholder-gray-500 focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200" placeholder="Enter UPI ID" type="text"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-mango-orange font-semibold text-sm">Verify</button>
+</div>
+</div>
+</div>
+<div class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-surface-dark overflow-hidden shadow-sm">
+<div class="p-4 border-b border-gray-200 dark:border-gray-700">
+<h3 class="font-bold text-mango-dark-blue dark:text-on-surface-dark">Credit / Debit Card</h3>
+</div>
+<div class="p-4 space-y-4">
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark dark:placeholder-gray-500 focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200" placeholder="Card Number" type="text"/>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark dark:placeholder-gray-500 focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200" placeholder="Name on Card" type="text"/>
+<div class="flex gap-4">
+<input class="w-1/2 rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark dark:placeholder-gray-500 focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200" placeholder="MM/YY" type="text"/>
+<input class="w-1/2 rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark dark:placeholder-gray-500 focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200" placeholder="CVV" type="password"/>
+</div>
+<div class="flex items-center">
+<input class="h-4 w-4 rounded border-gray-300 dark:border-gray-600 dark:bg-gray-700 text-mango-orange focus:ring-mango-orange/50" id="save-card" type="checkbox"/>
+<label class="ml-2 block text-sm text-gray-700 dark:text-on-surface-dark-secondary" for="save-card">Save card for future use</label>
+</div>
+</div>
+</div>
+<div class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-surface-dark overflow-hidden shadow-sm">
+<div class="p-4 border-b border-gray-200 dark:border-gray-700">
+<h3 class="font-bold text-mango-dark-blue dark:text-on-surface-dark">Net Banking</h3>
+</div>
+<div class="p-4">
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-transparent dark:text-on-surface-dark-secondary focus:border-mango-orange focus:ring focus:ring-mango-orange/50 transition duration-200">
+<option>Select your bank</option>
+<option>State Bank of India</option>
+<option>HDFC Bank</option>
+<option>ICICI Bank</option>
+<option>Axis Bank</option>
+</select>
+</div>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 w-full bg-white dark:bg-surface-dark p-4 border-t border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-center gap-2 text-sm text-gray-500 dark:text-on-surface-dark-secondary mb-4">
+<span class="material-symbols-outlined !text-base text-mango-green">lock</span>
+<span>100% Secure Payment</span>
+</div>
+<button class="w-full rounded-full bg-mango-orange py-4 text-center font-bold text-mango-dark-blue shadow-lg hover:bg-opacity-90 transition-all duration-300">
+                Pay ₹125.00
+            </button>
+</footer>
+</div>
+
+</body></html>

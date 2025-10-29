@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login or Sign Up - Mango Bus Stand</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFC107",
+                        "background-light": "#F7F7F7",
+                        "background-dark": "#121212",
+                        "text-light": "#333333",
+                        "text-dark": "#E0E0E0",
+                        "text-muted-light": "#757575",
+                        "text-muted-dark": "#B0B0B0",
+                        "border-light": "#E0E0E0",
+                        "border-dark": "#424242",
+                        "success": "#4CAF50",
+                        "error": "#F44336"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex items-center p-4 pb-2 bg-background-light dark:bg-background-dark">
+<button class="text-text-light dark:text-text-dark flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight flex-1 text-center pr-10">Mango Bus Stand</h2>
+</div>
+<main class="flex flex-1 flex-col justify-center px-4 sm:px-6 lg:px-8">
+<div class="mx-auto w-full max-w-md text-center">
+<h1 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-tight">Welcome! Let's get your ticket.</h1>
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal pt-2 pb-8">Enter your mobile number or email to continue.</p>
+<div class="space-y-6">
+<div>
+<label class="sr-only" for="contact-input">Phone number or Email</label>
+<div class="relative">
+<input autofocus="" class="form-input w-full rounded-lg border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-14 p-4 text-base font-normal text-text-light dark:text-text-dark placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark focus:border-primary focus:ring-2 focus:ring-primary/30" id="contact-input" placeholder="e.g., 9876543210 or name@example.com" type="text"/>
+</div>
+</div>
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-5 bg-primary text-text-light text-base font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Continue</span>
+</button>
+</div>
+<div class="flex items-center py-8">
+<div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+<span class="mx-4 flex-shrink text-sm font-medium text-text-muted-light dark:text-text-muted-dark">OR</span>
+<div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+</div>
+<div class="space-y-6">
+<p class="text-text-muted-light dark:text-text-muted-dark">We've sent a 6-digit code to +91 9876543210. <button class="font-semibold text-primary">Change</button></p>
+<div>
+<label class="sr-only" for="otp-input">Enter OTP</label>
+<div class="flex justify-center gap-2 sm:gap-3" id="otp-input">
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+<input class="form-input size-12 sm:size-14 rounded-lg text-center text-xl font-bold border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark focus:border-primary focus:ring-2 focus:ring-primary/30" maxlength="1" type="text"/>
+</div>
+</div>
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-5 bg-success text-white text-base font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Verify &amp; Proceed</span>
+</button>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Didn't receive code? <button class="font-semibold text-primary">Resend in 0:30</button></p>
+</div>
+</div>
+</main>
+<footer class="w-full py-6 px-4 text-center">
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark max-w-sm mx-auto">
+                By continuing, you agree to our <a class="font-medium text-primary hover:underline" href="#">Terms of Service</a> and <a class="font-medium text-primary hover:underline" href="#">Privacy Policy</a>.
+            </p>
+</footer>
+</div>
+</body></html>

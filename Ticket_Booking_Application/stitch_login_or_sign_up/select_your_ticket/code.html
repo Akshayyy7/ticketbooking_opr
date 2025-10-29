@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mango Bus Ticketing</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFBE0B",
+                        "secondary": "#2F4F4F",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden">
+<header class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-800">
+<div class="text-gray-300 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Mango Bus Ticketing</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-gray-300 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<main class="flex-grow px-4">
+<h2 class="text-white tracking-light text-[32px] font-bold leading-tight text-left pb-3 pt-6">Issue Ticket</h2>
+<div class="flex flex-col gap-4 py-3">
+<div class="flex max-w-[480px] flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-400 text-base font-medium leading-normal pb-2">From</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-400 focus:outline-0 focus:ring-0 border-none bg-gray-900 h-14 placeholder:text-gray-500 p-4 text-base font-normal leading-normal cursor-not-allowed" disabled="" value="Mango Bus Stand"/>
+</label>
+</div>
+<div class="flex max-w-[480px] flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-400 text-base font-medium leading-normal pb-2">To</p>
+<select class="form-select appearance-none flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-700 bg-background-dark focus:border-primary h-14 bg-[url('data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2724px%27%20height=%2724px%27%20fill=%27%23F8F9FA%27%20viewBox=%270%200%20256%20256%27%3e%3cpath%20d=%27M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z%27%3e%3c/path%3e%3c/svg%3e')] bg-no-repeat bg-right p-[15px] text-base font-normal leading-normal">
+<option value="one">Select Destination</option>
+<option value="two">City Central</option>
+<option value="three">North Suburbs</option>
+<option value="four">West Market</option>
+</select>
+</label>
+</div>
+<div class="flex max-w-[480px] flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-400 text-base font-medium leading-normal pb-2">Operator</p>
+<select class="form-select appearance-none flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-700 bg-background-dark focus:border-primary h-14 bg-[url('data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2724px%27%20height=%2724px%27%20fill=%27%23F8F9FA%27%20viewBox=%270%200%20256%20256%27%3e%3cpath%20d=%27M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z%27%3e%3c/path%3e%3c/svg%3e')] bg-no-repeat bg-right p-[15px] text-base font-normal leading-normal">
+<option value="one">Select Bus Operator</option>
+<option value="two">City Transit</option>
+<option value="three">Speedy Bus</option>
+<option value="four">Metro Express</option>
+</select>
+</label>
+</div>
+<div class="flex max-w-[480px] flex-col gap-3 py-3">
+<p class="text-gray-400 text-base font-medium leading-normal">Select Departure Time</p>
+<div class="grid grid-cols-3 gap-3">
+<button class="flex items-center justify-center h-12 rounded-lg bg-gray-900 border border-gray-700 text-gray-300 font-semibold focus:bg-primary/30 focus:border-primary dark:focus:text-white transition-colors duration-200">09:00 AM</button>
+<button class="flex items-center justify-center h-12 rounded-lg bg-primary/30 border-primary border text-white font-semibold transition-colors duration-200">09:30 AM</button>
+<button class="flex items-center justify-center h-12 rounded-lg bg-gray-900 border border-gray-700 text-gray-300 font-semibold focus:bg-primary/30 focus:border-primary dark:focus:text-white transition-colors duration-200">10:00 AM</button>
+<button class="flex items-center justify-center h-12 rounded-lg bg-gray-900 border border-gray-700 text-gray-300 font-semibold focus:bg-primary/30 focus:border-primary dark:focus:text-white transition-colors duration-200">10:30 AM</button>
+<button class="flex items-center justify-center h-12 rounded-lg bg-gray-900 border border-gray-700 text-gray-300 font-semibold focus:bg-primary/30 focus:border-primary dark:focus:text-white transition-colors duration-200">11:00 AM</button>
+</div>
+</div>
+<div class="flex max-w-[480px] flex-col gap-3 py-3">
+<p class="text-gray-400 text-base font-medium leading-normal">Number of Tickets</p>
+<div class="flex items-center justify-center gap-4">
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 border border-gray-700 text-gray-300 text-2xl font-bold">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<span class="text-4xl font-bold text-white w-16 text-center">1</span>
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 border border-gray-700 text-gray-300 text-2xl font-bold">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 w-full bg-background-dark p-4 pt-2 border-t border-gray-800">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 bg-primary text-gray-900 gap-2 text-base font-bold leading-normal tracking-[0.015em]">
+                View Fare
+            </button>
+</footer>
+</div>
+
+</body></html>

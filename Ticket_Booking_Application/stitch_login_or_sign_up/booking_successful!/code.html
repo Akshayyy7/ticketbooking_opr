@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FFBE0B",
+              "background-light": "#F8F9FA",
+              "background-dark": "#121212",
+              "surface-dark": "#1E1E1E",
+              "success": "#28A745",
+              "text-dark": "#343A40",
+              "text-light": "#6C757D"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden">
+<div class="flex items-center bg-background-dark p-4 justify-between sticky top-0 z-10 border-b border-gray-800">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">directions_bus</span>
+<h1 class="text-white text-lg font-bold">Mango Bus</h1>
+</div>
+<a class="text-white text-base font-bold leading-normal tracking-[0.015em] shrink-0" href="#">Done</a>
+</div>
+<main class="flex-grow px-4 py-6">
+<div class="flex flex-col items-center justify-center text-center mb-6">
+<div class="flex items-center justify-center size-16 bg-success/20 rounded-full mb-4">
+<span class="material-symbols-outlined text-success text-4xl">check_circle</span>
+</div>
+<h2 class="text-white text-[28px] font-bold leading-tight">Booking Successful!</h2>
+<p class="text-gray-400 text-base font-normal leading-normal mt-1">Your ticket is confirmed. Thank you for choosing Mango Bus!</p>
+</div>
+<div class="p-4 @container mb-6">
+<div class="flex flex-col items-center justify-start rounded-xl bg-surface-dark p-6">
+<div class="w-48 h-48 bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Scannable QR code for bus ticket" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOrffw02RmblZWbb7HuPiuFb5Hn_Zd35yQqrlbh6WeEkr-aGp_bBeiH9pqnkXFoGdj7gOJ4Y3rTxMTV7Jr_6JhXHsRyw4sLhWoyLkUqeoViBaokOPcoCsoJa4iuiKVB7uGVrat0TYoaXRAGSTtkymTx1ELoXNA9M-d_5xxSVjBsQ2DCD4eZrxJC5q2s4TNDOS986JJ2mdrXgTq6eEs7K4HR5SZIvYIfKBUUUm_qwf79NBbsYgn_StF2G_gFtnOJNu1z1yJV2vyiI0");'></div>
+<div class="flex w-full grow flex-col items-center justify-center gap-2 pt-4 text-center">
+<p class="text-white text-lg font-bold tracking-[-0.015em]">PNR: MNG123456789</p>
+<p class="text-gray-400 text-base font-normal">Scan this QR code to board</p>
+<p class="text-gray-400 text-base font-normal">Passenger: Alex Johnson</p>
+</div>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 bg-green-900/30 p-3 rounded-lg border border-green-700">
+<span class="material-symbols-outlined text-green-400">chat</span>
+<p class="text-green-300 text-sm flex-1">A copy of your ticket has been sent to your WhatsApp.</p>
+</div>
+<div class="flex items-center gap-3 bg-blue-900/30 p-3 rounded-lg border border-blue-700">
+<span class="material-symbols-outlined text-blue-400">mail</span>
+<p class="text-blue-300 text-sm flex-1">We've also sent a confirmation to your email address.</p>
+</div>
+</div>
+<details class="group bg-surface-dark rounded-xl overflow-hidden" open="">
+<summary class="flex items-center justify-between p-4 cursor-pointer list-none">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-10 bg-primary/20 rounded-full">
+<span class="material-symbols-outlined text-primary text-2xl">confirmation_number</span>
+</div>
+<div>
+<h3 class="text-white font-bold">Bangalore → Chennai</h3>
+<p class="text-gray-400 text-sm">Sat, 28 Oct 2023, 10:30 PM</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="border-t border-gray-800 p-4">
+<div class="space-y-4">
+<div>
+<h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2">Bus Details</h4>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<span class="text-gray-400">Operator:</span><span class="text-white font-medium text-right">Mango Travels</span>
+<span class="text-gray-400">Bus Type:</span><span class="text-white font-medium text-right">AC Sleeper (2+1)</span>
+<span class="text-gray-400">Boarding Point:</span><span class="text-white font-medium text-right">Central Bus Stand</span>
+<span class="text-gray-400">Boarding Time:</span><span class="text-white font-medium text-right">10:15 PM</span>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-4">
+<h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2">Passenger Info</h4>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<span class="text-gray-400">Name:</span><span class="text-white font-medium text-right">Alex Johnson</span>
+<span class="text-gray-400">Seat:</span><span class="text-white font-medium text-right">L7 (Lower)</span>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-4">
+<h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2">Fare Breakdown</h4>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<span class="text-gray-400">Base Fare:</span><span class="text-white font-medium text-right">₹850.00</span>
+<span class="text-gray-400">Taxes &amp; Fees:</span><span class="text-white font-medium text-right">₹50.00</span>
+<span class="text-gray-400 font-bold">Total Paid:</span><span class="text-white font-bold text-right">₹900.00</span>
+</div>
+</div>
+</div>
+</div>
+</details>
+</main>
+<div class="sticky bottom-0 bg-background-dark p-4 border-t border-gray-800">
+<div class="flex items-center justify-center gap-4">
+<button class="flex items-center justify-center gap-2 h-12 px-6 rounded-full text-white font-bold border-2 border-primary">
+<span class="material-symbols-outlined">share</span>
+<span>Share</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-primary text-text-dark font-bold">
+<span class="material-symbols-outlined">download</span>
+<span>Download Ticket</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>
